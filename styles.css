@@ -1,0 +1,151 @@
+/* Общий сброс стилей */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Стили для body */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f7f7f7;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header Section */
+.header-section {
+  background: linear-gradient(135deg, #4b8f8c, #82c0c5);
+  color: #fff;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.header-section h1 {
+  font-size: 3em;
+  margin-bottom: 10px;
+}
+
+.sub-heading {
+  font-size: 1.3em;
+  font-style: italic;
+  opacity: 0.9;
+}
+
+/* Navigation Menu */
+#navbar {
+  background-color: #333;
+  text-align: center;
+  padding: 15px 0;
+}
+
+#navbar ul {
+  list-style: none;
+}
+
+.nav-item {
+  display: inline-block;
+  margin: 0 20px;
+}
+
+.nav-item a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.1em;
+  padding: 8px 15px;
+  transition: all 0.3s ease;
+}
+
+.nav-item a:hover {
+  background-color: #4b8f8c;
+  border-radius: 5px;
+  color: #fff;
+}
+
+/* Main Content */
+#content-wrapper {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+/* Section Titles */
+.section-heading {
+  font-size: 2em;
+  text-align: center;
+  margin-bottom: 30px;
+  color: #4b8f8c;
+  position: relative;
+}
+
+.section-heading::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 3px;
+  background-color: #82c0c5;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* Album, Artist, Genre Cards */
+.album, .artist, .genre {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 25px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.album:hover, .artist:hover, .genre:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Images */
+.album-image, .artist-image {
+  max-width: 250px; /* Ограничение ширины */
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Titles под картинками */
+.album h3, .artist h3, .genre h3 {
+  font-size: 1.4em;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+/* Текст под заголовками */
+.album p, .artist p, .genre p {
+  font-size: 1em;
+  color: #666;
+}
+
+/* Футер */
+#footer-container {
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 20px 10px;
+  margin-top: 40px;
+  font-size: 0.9em;
+  opacity: 0.9;
+}
+
+/* Адаптивность для мобильных */
+@media (max-width: 768px) {
+  .album-image, .artist-image {
+    max-width: 200px;
+  }
+
+  .nav-item {
+    display: block;
+    margin: 10px 0;
+  }
+}
